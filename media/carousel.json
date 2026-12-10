@@ -1,5 +1,5 @@
 {
-	"ultima_actualizacion": "29/11/2026",
+	"ultima_actualizacion": "10/12/2026",
 	"imagenes":
 	[
 		{
@@ -21,16 +21,16 @@
 	"novedades":
 	[
 		{
+			"texto": "Homilía Inmaculada Concepción"
+		},
+		{
 			"texto": "Homilía 1er Domingo de Adviento"
 		},
 		{
-			"texto": "Homilía Cristo Rey Tiempo Ordinario"
+			"texto": "Homilía Cristo Rey"
 		},
 		{
 			"texto": "Horarios de Misas"
-		},
-		{
-			"texto": "Balance Parroquia Octubre 2026"
 		}
 	]
 }

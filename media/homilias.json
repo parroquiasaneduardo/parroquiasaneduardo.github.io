@@ -3,6 +3,12 @@
 	[	
 		{
 			"tiempo": "Tiempo Adviento",
+			"descripcion": "Inmaculada Concepción",
+			"fecha" : "08/12/2026",
+			"audio" : "media/homilias/Inmaculada Concepcion 2026.mp3"
+		},
+		{
+			"tiempo": "Tiempo Adviento",
 			"descripcion": "1er Domingo",
 			"fecha" : "29/11/2026",
 			"audio" : "media/homilias/1er Domingo Adviento 2026.mp3"
@@ -150,12 +156,6 @@
 			"descripcion": "Corpus Christi",
 			"fecha" : "07/06/2026",
 			"audio" : "media/homilias/Corpus Christi 2026.mp3"
-		},
-		{
-			"tiempo": "Tiempo Ordinario",
-			"descripcion": "Santísima Trinidad",
-			"fecha" : "31/05/2026",
-			"audio" : "media/homilias/Santisima Trinidad 2026.mp3"
 		}
 	],
 	"historicas":

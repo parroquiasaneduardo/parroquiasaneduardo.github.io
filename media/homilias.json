@@ -3,6 +3,12 @@
 	[	
 		{
 			"tiempo": "Tiempo Adviento",
+			"descripcion": "3er Domingo",
+			"fecha" : "13/12/2026",
+			"audio" : "media/homilias/3er Domingo Adviento 2026.mp3"
+		},
+		{
+			"tiempo": "Tiempo Adviento",
 			"descripcion": "Inmaculada Concepción",
 			"fecha" : "08/12/2026",
 			"audio" : "media/homilias/Inmaculada Concepcion 2026.mp3"
@@ -150,12 +156,6 @@
 			"descripcion": "Domingo XI",
 			"fecha" : "14/06/2026",
 			"audio" : "media/homilias/Domingo XI Tiempo Ordinario 2026.mp3"
-		},
-		{
-			"tiempo": "Tiempo Ordinario",
-			"descripcion": "Corpus Christi",
-			"fecha" : "07/06/2026",
-			"audio" : "media/homilias/Corpus Christi 2026.mp3"
 		}
 	],
 	"historicas":

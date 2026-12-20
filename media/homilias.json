@@ -3,6 +3,12 @@
 	[	
 		{
 			"tiempo": "Tiempo Adviento",
+			"descripcion": "4to Domingo",
+			"fecha" : "20/12/2026",
+			"audio" : "media/homilias/4to Domingo Adviento 2026.mp3"
+		},
+		{
+			"tiempo": "Tiempo Adviento",
 			"descripcion": "3er Domingo",
 			"fecha" : "13/12/2026",
 			"audio" : "media/homilias/3er Domingo Adviento 2026.mp3"
@@ -150,12 +156,6 @@
 			"descripcion": "Domingo XII",
 			"fecha" : "21/06/2026",
 			"audio" : "media/homilias/Domingo XII Tiempo Ordinario 2026.mp3"
-		},
-		{
-			"tiempo": "Tiempo Ordinario",
-			"descripcion": "Domingo XI",
-			"fecha" : "14/06/2026",
-			"audio" : "media/homilias/Domingo XI Tiempo Ordinario 2026.mp3"
 		}
 	],
 	"historicas":

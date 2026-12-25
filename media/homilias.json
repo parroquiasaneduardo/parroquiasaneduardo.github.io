@@ -2,6 +2,12 @@
 	"dominicales":
 	[	
 		{
+			"tiempo": "Tiempo Navidad",
+			"descripcion": "Nochebuena",
+			"fecha" : "24/12/2026",
+			"audio" : "media/homilias/Nochebuena 2026.mp3"
+		},
+		{
 			"tiempo": "Tiempo Adviento",
 			"descripcion": "4to Domingo",
 			"fecha" : "20/12/2026",
@@ -144,18 +150,6 @@
 			"descripcion": "Domingo XIV",
 			"fecha" : "05/07/2026",
 			"audio" : "media/homilias/Domingo XIV Tiempo Ordinario 2026.mp3"
-		},
-		{
-			"tiempo": "Tiempo Ordinario",
-			"descripcion": "Domingo XIII",
-			"fecha" : "28/06/2026",
-			"audio" : "media/homilias/Domingo XIII Tiempo Ordinario 2026.mp3"
-		},
-		{
-			"tiempo": "Tiempo Ordinario",
-			"descripcion": "Domingo XII",
-			"fecha" : "21/06/2026",
-			"audio" : "media/homilias/Domingo XII Tiempo Ordinario 2026.mp3"
 		}
 	],
 	"historicas":

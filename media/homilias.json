@@ -144,12 +144,6 @@
 			"descripcion": "Domingo XV",
 			"fecha" : "12/07/2026",
 			"audio" : "media/homilias/Domingo XV Tiempo Ordinario 2026.mp3"
-		},
-		{
-			"tiempo": "Tiempo Ordinario",
-			"descripcion": "Domingo XIV",
-			"fecha" : "05/07/2026",
-			"audio" : "media/homilias/Domingo XIV Tiempo Ordinario 2026.mp3"
 		}
 	],
 	"historicas":
